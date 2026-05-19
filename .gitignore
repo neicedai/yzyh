@@ -1,0 +1,18 @@
+.gradle/
+build/
+app/build/
+
+local.properties
+*.iml
+.idea/
+
+*.apk
+*.aab
+
+*.keystore
+*.jks
+
+*.log
+*.tmp
+
+新建 文本文档.txt
